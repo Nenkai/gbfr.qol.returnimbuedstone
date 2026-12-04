@@ -2,7 +2,7 @@
   "ModId": "gbfr.qol.returnimbuedstone",
   "ModName": "Return Imbued Stones",
   "ModAuthor": "Nenkai",
-  "ModVersion": "1.1.0",
+  "ModVersion": "1.1.1",
   "ModDescription": "Returns original stone when imbuing a weapon again.\nNOTE: Make sure this mod is updated when the game is updated, otherwise it may not work.",
   "ModDll": "gbfr.qol.returnimbuedstone.dll",
   "ModIcon": "Preview.png",
@@ -55,5 +55,5 @@
   "SupportedAppId": [
     "granblue_fantasy_relink.exe"
   ],
-  "ProjectUrl": "https://www.nexusmods.com/granbluefantasyrelink/mods/425"
+  "ProjectUrl": "https://github.com/Nenkai/gbfr.qol.returnimbuedstone"
 }

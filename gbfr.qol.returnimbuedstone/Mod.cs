@@ -111,7 +111,13 @@ public unsafe class Mod : ModBase // <= Do not Remove.
         string signaturesFolder = Path.Combine(_modLoader.GetDirectoryForModId(_modConfig.ModId), "Signatures");
         scanManager.InitializeScans(signaturesFolder, _modConfig.ModId);
 
-        string sourceGroup = _userDefinedParams.IsEndlessRagnarok() ? "granblue_fantasy_relink_er" : "granblue_fantasy_relink";
+        string sourceGroup = "";
+        if (_userDefinedParams.ApplicationVersion >= Version.Parse("2.1.1"))
+            sourceGroup = "granblue_fantasy_relink_er_v2.1.1";
+        else if (_userDefinedParams.IsEndlessRagnarok())
+            sourceGroup = "granblue_fantasy_relink_er";
+        else
+            sourceGroup = "granblue_fantasy_relink";
 
         scanManager.AddScan("GiveStoneItem", sourceGroup, (addr) =>
             Wrapper_AddPendulum = _hooks!.CreateWrapper<GivePendulumDelegate>(addr, out nint wrapperAddress));

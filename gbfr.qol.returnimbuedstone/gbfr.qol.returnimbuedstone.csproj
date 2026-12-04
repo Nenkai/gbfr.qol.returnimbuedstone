@@ -56,6 +56,9 @@
     <None Update="Signatures\granblue_fantasy_relink.ini">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
+    <None Update="Signatures\granblue_fantasy_relink_er_v2.1.1.ini">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
     <None Update="Signatures\granblue_fantasy_relink_er.ini">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
