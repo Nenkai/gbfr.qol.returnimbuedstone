@@ -1,5 +1,4 @@
-﻿using gbfr.qol.returnimbuedstone.Configuration;
-using gbfr.qol.returnimbuedstone.Template;
+﻿using gbfr.qol.returnimbuedstone.Template;
 
 using gbfrelink.utility.manager.Interfaces;
 
@@ -45,11 +44,6 @@ public unsafe class Mod : ModBase // <= Do not Remove.
     private readonly IMod _owner;
 
     /// <summary>
-    /// Provides access to this mod's configuration.
-    /// </summary>
-    private Config _configuration;
-
-    /// <summary>
     /// The configuration of the currently executing mod.
     /// </summary>
     private readonly IModConfig _modConfig;
@@ -80,7 +74,6 @@ public unsafe class Mod : ModBase // <= Do not Remove.
         _hooks = context.Hooks;
         _logger = context.Logger;
         _owner = context.Owner;
-        _configuration = context.Configuration;
         _modConfig = context.ModConfig;
 
 #if DEBUG
@@ -243,16 +236,6 @@ public unsafe class Mod : ModBase // <= Do not Remove.
         _giveItemHook.OriginalFunction(@this, itemId, count, flag);
         _giveItemHook.Disable();
     }
-
-    #region Standard Overrides
-    public override void ConfigurationUpdated(Config configuration)
-    {
-        // Apply settings from configuration.
-        // ... your code here.
-        _configuration = configuration;
-        _logger.WriteLine($"[{_modConfig.ModId}] Config Updated: Applying");
-    }
-    #endregion
 
     #region For Exports, Serialization etc.
 #pragma warning disable CS8618 // Non-nullable field must contain a non-null value when exiting constructor. Consider declaring as nullable.

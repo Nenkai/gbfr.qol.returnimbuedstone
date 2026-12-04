@@ -1,6 +1,4 @@
-﻿using gbfr.qol.returnimbuedstone.Configuration;
-
-namespace gbfr.qol.returnimbuedstone.Template
+﻿namespace gbfr.qol.returnimbuedstone.Template
 {
     /// <summary>
     /// Base class for implementing mod functionality.
@@ -60,12 +58,6 @@ namespace gbfr.qol.returnimbuedstone.Template
                 A. Redo memory modifications.
                 B. Re-activate hooks. (Reloaded.Hooks Supports This!)
             */
-        }
-
-        public virtual void ConfigurationUpdated(Config configuration)
-        {
-            // Apply settings from configuration.
-            // ... your code here.
         }
     }
 }

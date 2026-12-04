@@ -1,6 +1,4 @@
-﻿using gbfr.qol.returnimbuedstone.Configuration;
-
-using Reloaded.Mod.Interfaces;
+﻿using Reloaded.Mod.Interfaces;
 
 using IReloadedHooks = Reloaded.Hooks.ReloadedII.Interfaces.IReloadedHooks;
 
@@ -25,11 +23,6 @@ namespace gbfr.qol.returnimbuedstone.Template
         /// Provides access to the Reloaded logger.
         /// </summary>
         public ILogger Logger { get; set; } = null!;
-
-        /// <summary>
-        /// Provides access to this mod's configuration.
-        /// </summary>
-        public Config Configuration { get; set; } = null!;
 
         /// <summary>
         /// Configuration of this mod.
